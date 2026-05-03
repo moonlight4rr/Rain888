@@ -1,0 +1,78 @@
+﻿*{padding:0;margin:0;}
+body {
+    background-color:#fff;
+}
+.red{color:red;}
+.content{width:50%;margin:0 auto;}
+.head{font-size:14px;margin:32px 0;margin-top:80px;}
+.head h3{display:inline-block;}
+.head p{display:inline-block;float:right;}
+.head p>span{font-weight:600;}
+
+.main {
+    height:430px;
+    background-color: #fff;
+    padding: 12px 30px;
+    box-shadow: 0 6px 32px rgba(0,0,0,.13);
+}
+.box_l{position:relative;padding-left:130px;}
+.box_title,.title_warno{top:-22px;left:130px;font-size:14px;position:absolute;}
+
+.title>p{font-size:18px;}
+.qr_box{width:300px;float:left;}
+.img_box {
+    width: 298px;
+    height: 298px;
+    margin-top: 15px;
+    border: 1px solid #ddd;
+}
+.img_box>img{width:270px;height:270px;vertical-align:middle; margin:14px;}
+.img_down {
+    margin-top:15px;
+    height: 44px;
+    padding: 8px 0 8px 125px;
+    color:#fff;
+    background: #ff7674 url('../../Images/Page/pc_red.png') 50px 8px no-repeat;
+}
+.box_r {
+    float: left;
+    width: 379px;
+    height: 421px;
+    padding-left: 50px;
+    margin-top: -20px;
+    background: url('../../Images/Page/pc_icon_phone-bg.png') 50px 0 no-repeat;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 48px;
+    padding-top: 25px;
+    border-top: 1px solid #ddd;
+}
+.footer>span{
+    font-size:14px;
+}
+
+@media(max-width:1840px){
+    .content{width:60%;}
+}
+@media(max-width:1500px){
+    .content {
+        width: 70%;
+    }
+}
+@media(max-width:1340px) {
+    .content {
+        width: 80%;
+    }
+}
+@media(max-width:1200px){
+    .content {
+        width: 90%;
+    }
+}
+@media(max-width:1024px) {
+    .content {
+        width: 99%;
+    }
+}

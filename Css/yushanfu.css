@@ -1,0 +1,50 @@
+body {
+margin:0;
+}
+.bigBox {
+    width: 100%;
+    background-image: url(../images/yunBg.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 8% 13%;
+    font-size: 14px;
+    height:100%;
+}
+.zMon{
+    color: red;
+}
+.ma{
+    width: 164px;
+    height: 164px;
+    margin: 0 auto;
+}
+.boxTit{
+    text-align: center;
+    padding: 7%;
+    border-bottom: 1px solid #eee;
+}
+.boxCon{
+    text-align: center;
+}
+
+.ztext{
+    text-align: left;
+}
+.zbtn{
+    width: 100%;
+    height: 28px;
+    color: white;
+    background: #ffbe00;
+    line-height: 28px;
+    border-radius: 5px;
+    margin: 5% 0!important;
+    cursor:pointer;
+}
+.boxCon div{
+    margin: 5px 0;
+}
+.boxFoot div{
+    margin: 5px 0;
+}

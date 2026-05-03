@@ -1,0 +1,153 @@
+﻿ * {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #F7F7F7;
+}
+
+.content {
+    width: 35%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.border {
+    border: 1px solid #ddd;
+    border-top: none;
+}
+
+header {
+    height: 64px;
+    line-height: 64px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+    header img,
+    header h4 {
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+h1 {
+    height: 98px;
+    line-height: 98px;
+    color: red;
+}
+
+.center {
+    height: auto;
+    margin-top: 30px;
+    padding: 30px 0;
+    
+}
+
+.payImg {
+    width: 175px;
+    height: auto;
+    position: relative;
+    text-align: center;
+    margin: 0 auto;
+    padding: 6px;
+    border: 1px solid #d3d3d3;
+    -webkit-box-shadow: 1px 1px 1px #ccc;
+    box-shadow: 1px 1px 1px #ccc;
+}
+
+.showgroup {
+    margin: 45px 0;
+}
+
+.show_text {
+    width: 500px;
+    /*display: none;*/
+    height: 0;
+    overflow: hidden;
+    /*padding: 30px 0;*/
+    margin: 0 auto;
+}
+
+.show_border {
+    border-top: 1px dashed #DADADA;
+}
+
+.show_text p {
+    margin: 5px 0;
+    font-size: 12px;
+}
+
+.show_text .left {
+    float: left;
+}
+
+.show_text .right {
+    float: right;
+}
+
+#show {
+    text-align: center;
+    position: absolute;
+}
+
+    #show img {
+        position: absolute;
+    }
+
+.time {
+    margin: 30px 0;
+}
+
+.count span {
+    background-color: #12A500;
+    color: #fff;
+    border-radius: 5px;
+    margin: 0 3px;
+}
+
+    .count span > p {
+        margin: 10px 0;
+    }
+
+.bottom {
+    padding-top: 18px;
+    width: 500px;
+    margin: 0 auto;
+    border-bottom: 1px dashed #DADADA;
+}
+
+.bottom_img {
+    margin-top: -51px;
+}
+
+.img_text {
+    background-color: #fff;
+    padding: 30px 0;
+}
+
+    .img_text img,
+    .img_text p {
+        display: inline-block;
+        font-size: 14px;
+    }
+
+.bottom_word {
+    color: #898989;
+    font-size: 12px;
+    margin: 30px 0;
+}
+
+.changew {
+    display: block !important;
+}
+
+/*响应式*/
+@media(max-width:768px){
+    .content{width:80%;}
+    .show_text{width:90%;}
+    .bottom{width:80%;}
+}

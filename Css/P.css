@@ -1,0 +1,321 @@
+
+*{margin:0px;padding: 0px;}
+body,div,ul,ol,li,h1,h2,h3,h4,h5,h6,form,fieldset,legend,input,button,textarea,p,blockquote,th,td,span{ margin:0px; padding:0px; }
+body { background:#F2F2F2;color:#666;font-size:14px;font-family:"微软雅黑","Microsoft Yahei", Arial;}
+a {color:#333;outline:none;text-decoration: none;}
+a:hover{text-decoration: none;}
+a:focus{text-decoration: none;outline:none;}
+img {
+    border: none;
+    
+}
+
+#codeimg {
+    margin: -17px 11px;
+    padding: -5px 12px;
+    width: 84px;
+    height: 35px;
+    line-height: 35px;
+    color: #14D0BC;
+    float: left;
+    margin: -23px 126px;
+}ol, ul, li {
+    list-style: none;
+}
+@font-face {
+  font-family: 'iconfont';  /* project id 623857 */
+  src: url('//at.alicdn.com/t/font_623857_zqhsplqmfkyv6lxr.eot');
+  src: url('//at.alicdn.com/t/font_623857_zqhsplqmfkyv6lxr.eot?#iefix') format('embedded-opentype'),
+  url('//at.alicdn.com/t/font_623857_zqhsplqmfkyv6lxr.woff') format('woff'),
+  url('//at.alicdn.com/t/font_623857_zqhsplqmfkyv6lxr.ttf') format('truetype'),
+  url('//at.alicdn.com/t/font_623857_zqhsplqmfkyv6lxr.svg#iconfont') format('svg');
+}
+
+/*checkbox*/
+.checkbox input[type="checkbox"] {
+    cursor: pointer;
+    opacity: 0;
+    z-index: 1;
+    outline: none !important;
+}
+
+.checkbox label {
+    display: inline-block;
+    padding-left: 5px;
+    position: relative;
+}
+
+.checkbox-success input[type="checkbox"]:checked + label::before {
+    background-color: #34D4C3;
+    border-color: #34D4C3;
+}
+
+.checkbox label::before {
+    -o-transition: 0.3s ease-in-out;
+    -webkit-transition: 0.3s ease-in-out;
+    background-color: #ffffff;
+    border-radius: 3px;
+    border: 1px solid #cccccc;
+    content: "";
+    display: inline-block;
+    height: 17px;
+    left: 0;
+    margin-left: -20px;
+    position: absolute;
+    transition: 0.3s ease-in-out;
+    width: 17px;
+    outline: none !important;
+}
+
+.checkbox-success input[type="checkbox"]:checked + label::after {
+    color: #ffffff;
+}
+
+.checkbox input[type="checkbox"]:checked + label::after {
+    content: "\f00c";
+    font-family: 'FontAwesome';
+}
+
+.checkbox label::after {
+    color: #555555;
+    display: inline-block;
+    font-size: 11px;
+    height: 16px;
+    left: 0;
+    margin-left: -20px;
+    padding-left: 3px;
+    padding-top: 1px;
+    position: absolute;
+    top: 0;
+    width: 16px;
+}
+
+.pull-left {margin:0!important ;
+}
+/*header*/
+.header {
+    width: 100%;
+    height: 90px;
+}
+.top{
+    width:80%;
+    margin:0 auto;
+}
+    .top > h3 {
+        color: #fff;
+        line-height: 60px;
+    }
+/*bottom*/
+.bottom{
+    padding:60px 0;
+}
+.container {
+    width: 80%!important;
+    margin: 0 auto;
+    text-align:center;
+}
+.container >ul li{
+    list-style:none;
+    display:inline-block;
+}
+    .container a, .container p {
+        text-decoration: none;
+        color: #949494!important;
+    }
+    /*轮播*/
+    #signin .centered,
+    #login .centered {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+/*登录*/
+#signin,
+#login{width:100%;height:566px;position: relative;}
+.user_content{margin:15px;width:90%;}
+.signin{height:460px; background-color: rgba(255,255,255,0.6);padding-left:20px;padding-right: 20px;text-align: center;top:40px; left: 60%;}
+.sign50{width:100%;height:50px;border-bottom: 1px dashed #E2E2E2;line-height: 50px;}
+.signl{font-size:16px;float: left;color:#337ab7!important ;}
+.inpt8 {
+    color: #14D0BC !important;
+}
+.signr {
+    color: #14D0BC;
+    float: right;
+}
+.signr:hover{color:#14D0BC;}
+.sign47{width:100%;height:47px;padding-left: 60px;padding-right: 60px;margin-top:10px}
+.sigl{width:66px;height:47px;float:left;font-size:16px;line-height: 47px;color: #333;}
+.sigm{width:1px;height:30px;float: left;margin:10px 40px 0 40px;
+	background:linear-gradient(rgba(200,200,200,0.1),rgba(200,200,200,200.7),rgba(200,200,200,0.1))}
+.sigr{width:66px;height:47px;float:right;font-size:16px;line-height: 47px;color: #333;}
+.sign138{width:100%;position: relative;overflow: hidden;}
+.word{
+	left:40px;margin:12px 0;width:90%;height:40px;border-color:transparent transparent #ccc transparent ;border-bottom-width: 1px;text-indent:0.7em;
+}
+.words {
+    left: 40px;
+    margin: 9px 0;
+    width: 90%;
+    height: 40px;
+    border-color: transparent transparent #ccc transparent;
+    border-bottom-width: 1px;
+    text-indent: 0.7em;
+}
+.code{width:90%;margin:0 auto;}
+.yzm{position: absolute;top:75px;left:460px;width:90px;height:35px;background:#E2E2E2;text-align: center;line-height: 35px;color:#333;border-radius: 5px;letter-spacing:4px;font-size: 16px;}
+#kbq1{position: absolute;top:85px;left:565px;color:#14D0BC;font-size: 12px;height: 40px;line-height: 40px;}
+.psd {
+    width: 260px;
+    margin: 0 auto;
+}
+.psd>.putt-left{float:left;}
+.remeberPwd {padding:0!important ;
+}
+.fot a {
+    color: #14D0BC;
+}
+.fot a:hover{color:#14D0BC;}
+#login .sinpo,
+#signin .sinpo {
+    position: relative;
+    background: #14D0BC;
+    width: 80%;
+    height: 45px;
+    margin: 0 auto;
+    top: 20px;
+    color: #fff;
+    font-size: 17px;
+    overflow: hidden;
+    border-radius: 25px;
+}
+#signin .sinpo:active{color:#fff!important ;}
+#sign-btn{width: 260px;height:45px;background: #14D0BC;border-radius: 25px;border: none;}
+.btn-mb{width:0px;height:0px;background: #FFA217;position: absolute;top:25px;left:130px;border-radius: 25px;transition: all 0.4s;opacity: 0;}
+#sign-btn:hover~.btn-mb{width: 260px;top:0;left:0;height:45px;opacity:0.6;transition: all 0.4s;}
+.btn-mb:hover{width: 260px;left:0;top:0;height:45px;opacity:0.6;transition: all 1s;}
+.btn-zi {
+    height: 45px;
+    line-height: 45px;
+    color: #fff;
+    font-size: 18px;
+}
+.btn-zi:hover{color:#fff;}
+.signup{color: #999;float: left;margin-top:35px;margin-left:50px;}
+.signwx{float: left;margin-top:60px;margin-left: -140px;}
+#signi1{font-size:50px;color:#ccc;transition: all 0.4s;}
+#signi1:hover{color: green;transition: all 0.4s;}
+/*注册*/
+.login {
+    height: 506px;
+    background-color: rgba(255,255,255,0.6);
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+   z-index:999;
+    top: 34px;
+    left: 60%;
+  
+}
+.sign1382{width:100%;position: relative;top:10px;}
+.yzm1{position: absolute;top:130px;left:160px;width:90px;height:35px;background:#E2E2E2;text-align: center;line-height: 35px;color:#333;border-radius: 5px;letter-spacing:4px;font-size: 16px;}
+#kbq{position: absolute;top:140px;left:255px;color:#0A84FF;font-size: 12px;}
+.btn-zi1 {
+    height: 45px;
+    line-height: 45px;
+    color: #fff!important;
+    font-size: 18px;
+}
+.btn-zi1:hover{color:#fff;}
+#sendcode:focus {
+    outline: 0;
+}
+/*忘记密码*/
+.for_container{
+    height:430px!important ;
+}
+
+.gray {
+    background-color: #AFAFAF!important ;
+    border-color: #AFAFAF!important ;
+}
+
+/*响应式*/
+
+@media (min-width:1200px){
+    #signin,
+    #login {
+        background: url(../Images/login_back.png);
+        background-position: center center;
+    }
+    .login,
+    .signin{
+        position: absolute;
+        width:380px;
+    }
+   
+    .header {
+        background-color: #fff;
+    }
+    .top > h3 {
+        color: #14D0BC;
+        line-height: 60px;
+    }
+}
+@media(max-width:1200px)and (min-width:768px) {
+    #signin,
+    #login {width:60%;margin:0 auto;
+    }
+}
+@media only screen and (max-width: 1199px) {
+    body {
+        background: url(../Images/sign.jpg);
+        background-size:cover;
+    }
+    .signin,
+    .login {
+       margin:0 auto;
+    }
+   
+    .content {
+        margin-top: 10%;
+    }
+    #myCarousel {
+        display: none;
+    }
+}
+@media(min-width:1024px)and (max-width:1119px){
+    .inputs3 {
+        width: 77% !important;
+    }
+}
+@media(min-width:768px)and (max-width:961px) {
+    .inputs3 {
+        width: 69% !important;
+    }
+}
+@media (min-width:1200px){
+    .content{width:80%;margin:0 auto;}
+}
+
+@media  (max-width: 420px) {
+    body {
+        background: url(../Images/sign.jpg);
+    }
+    .inputs3 {
+        width: 66%!important ;
+        margin: 0 auto;
+    }
+}
+@media (max-width: 380px) {
+    .inputs3 {
+        width: 60% !important;
+        margin: 0 auto;
+    }
+}
+@media(max-width:320px){
+    .inputs3 {
+        width: 54% !important;
+        margin: 0 auto;
+    }
+}

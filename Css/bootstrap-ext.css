@@ -1,0 +1,25 @@
+/*bootstrapÑùÊ½À©Õ¹*/
+.form-group {
+    display: flex;
+}
+
+.form-control-label {
+    width: 100px;
+    text-align: right;
+    margin-top: 8px;
+}
+
+.form-control-input {
+    width: 200px;
+    margin-left: 10px;
+}
+
+.form-control-text {
+    border: none;
+    border-radius: 0px;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    width: 200px;
+    margin-bottom: 0px;
+    padding-top: 8px;
+}

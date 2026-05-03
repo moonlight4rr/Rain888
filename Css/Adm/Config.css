@@ -1,0 +1,182 @@
+﻿*{padding:0;margin:0;}
+/*@import url('wechat.css');*/
+/*input*/
+    .my_demo .layui-layer-content {
+        padding: 0 !important;
+    }
+.my_skin .layui-layer-content {
+    padding: 20px;
+}
+.my_skin .layui-layer-input {
+    display: block;
+    width: 230px !important;
+    height: 36px;
+    margin: 0 auto;
+    line-height: 30px;
+    padding-left: 10px;
+    border: 1px solid #e6e6e6;
+    color: #333;
+}
+ .text_center {
+    text-align: center!important ;
+}
+.selectpicker {
+    width:100%;
+}
+form .form-control, .matter .form-control {
+    padding-left: 10px !important;
+    background-color:#fff;
+}
+.ali{white-space:nowrap;}
+.ali label{
+    width:220px;
+    text-align:left;
+    margin:0 7px;
+}
+.ali>.form-control {width: 220px;margin: 0 5px; }
+.ali input{display:inline-block;}
+.ali>.btn-danger{margin:0 15px;}
+/*table*/
+th, td {
+    vertical-align: middle !important;
+    white-space: nowrap;
+}
+.line_bottom {
+    margin-bottom:20px!important ;
+}
+    /*select*/
+    select {
+    height: 34px;
+    border-radius: 3px;
+    padding-left: 10px;
+    font-size: 14px;
+    background: #fff;
+    border: 1px solid #BDC4C9;
+    box-shadow: inset 0px 1px 0px #F1F0F1;
+}
+select,option{text-align-last:center;
+       text-align:center;
+}
+
+/*button*/
+.btn-default {
+    background-color: #399AFE !important;
+    color: #fff !important;
+}
+
+#deletes {
+    background-color: #EC407A;
+    color: #fff;
+}
+#btn_Search{margin:0 10px;}
+/*font*/
+.red {
+    color: red;
+}
+.blue {color: blue;}
+.green{color:green;}
+.orange { color: orange;}
+.bold { font-weight: bold;}
+.gray {color: #bdbdbd;}
+.darkgreen { color: #006064!important;}
+.darkred {color: #e57373!important ;}
+
+.align_center{text-align:center;}
+.align_center img{margin:15px 0;}
+/*layer*/
+body .my_skin .layui-layer-btn .layui-layer-btn1 {
+    background: #1E9FFF !important;
+    color: #fff;
+}
+
+body .my_skin .layui-layer-btn .layui-layer-btn0 {
+    background: #fff !important;
+    color: #333;
+    border: 1px solid #DEDEDE;
+}
+/*user*/
+.up_avatar >img{height:100px;}
+
+.top {
+    height: auto;
+    line-height: 50px;
+    background-color: #fff;
+    background: #fff;
+    margin: -20px -30px 20px -30px;
+    padding: 3px;
+    border-bottom: none;
+}
+ .top ol {
+        line-height: 72px;
+        height: 60px;
+        text-indent: 9px;
+}
+ .top_center{width:98%;margin:0 auto;}
+ .top ol{display:inline-block;}
+    .top ol li>a{font-weight:600;}
+    .center{width:96%; margin:0 auto;}
+.top_right {
+    display: inline-block;
+    float: right;
+    line-height: 104px;
+    height: 78px;
+}
+    .top_right a {
+        border: 1px solid #E8EBED;
+        padding: 5px;
+        cursor:pointer;
+    }
+.panel-default {
+    padding:20px;
+}
+.panel-title {
+    color: #58666E;
+}
+.panel-tools {
+    display: inline-block;
+    list-style: none;
+    float: right;
+}
+
+#accountType {
+    text-align-last:center;
+}
+.panel-title {
+    padding-bottom: 15px;
+}
+.line select{display:inline-block;}
+.line input, #orderStatus, #ddlOrderStatus {
+    display: inline-block;
+}
+ .line{margin:5px 0;}
+ .line .mright{margin-right:25px;}
+
+.show{display:inline-block!important;}
+table img{ width:100px;
+}
+
+.expand-tool {
+    cursor:pointer;
+}
+.panel-fullsize {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    overflow: auto;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+.line>div{width:100%;}
+.line>div>p{display:inline-block;width:106px;text-align:right;}
+/*.line>div>input,.line>div>select,.line>input{width:160px!important ;}*/
+.line > div > p>.btn { width: 92px!important; }
+.line>div>select{text-align-last:center;}
+@media(min-width:768px) {
+    .line{display:inline-block;}
+}
+@media(max-width:768px) {
+    .my_demo {
+        width:98%!important ;
+    }
+}

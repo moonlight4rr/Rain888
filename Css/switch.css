@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.header {
+    position: absolute;
+    width: 100%;
+    height: 107px;
+    background-color: #EFEFEF;
+}
+.head-top {
+    height: 30px;
+    background-color: #00548B;
+}
+.content {
+    width: 100%;
+    min-height: 240px;
+    margin-top: 130px;
+    position: absolute;
+}
+.concenter {
+    width: 71.9%;
+    margin: 0 auto;
+    border-top: 2px solid #7EBCE2;
+}
+.panel-default {
+    border-color: #ddd;
+}
+.panel {
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    -webkit-box-shadow: 0 1px 1px rgba(0,0,0,.05);
+    box-shadow: 0 1px 1px rgba(0,0,0,.05);
+}
+.panel-body {
+    padding: 15px;
+}
+
+.disable {
+    text-decoration: none;
+    cursor: default;
+    background: #689BB9;
+    border-color: #b5b5b5;
+    box-shadow: none;
+    filter: none;
+    height: 48px;
+    line-height: 48px;
+}
+.ui-button-XL {
+    color: white;
+    text-align: center;
+    height: 50px;
+    line-height: 48px;
+    padding: 0;
+    font-size: 18px;
+    width: 220px;
+    font-family: "Microsoft Yahei";
+    font-weight: 700;
+    text-shadow: 0 1px 2px rgba(0,0,0,.3);
+    text-decoration:none;
+}
+.disable:hover{
+    filter: none;
+    background: #35939E !important;
+    border-color: #b5b5b5;
+    color: white;
+    text-decoration:none;
+}
+.disable:active,.disable:link,.disable:visited {
+    text-decoration:none;
+    color: white;
+}
+.banklist ul li {
+    margin: 10px 10px;
+    position: relative;
+    width: 147px;
+    height: 46px;
+    border: 1px dashed #c3c3c3;
+    line-height: 45px;
+}
+.banklist ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.banklist ul li img{
+    width: 100%;
+}
+.bottom {
+    position: relative;
+    height: 120px;
+}
+.methods {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: none;
+    width: 21px;
+    height: 21px;
+    background: url(../Images/bank_logos_small/bank/payment_chosen.png);
+}
+.imgborder {
+    border: 1px solid #fe7000!important;
+}
+.show {
+    display: block!important;
+}
+.foodiv {
+    width: 6%;
+    margin: 0 auto;
+    height: 130px;
+    background: #eee;
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-radius: 10px;
+    top: 34%;
+    text-align: center;
+    display: block;
+}
+
+#foo {
+    margin-top: 45%;
+    margin-left: 51%;
+}
+
+.text {
+    margin-top: 79%;
+}
+.foobox {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+}
+.ui-button {
+    cursor: pointer;
+    position: absolute;
+    bottom: 37px;
+    margin-left: 15%;
+}
+@media screen and (max-width: 1024px) {
+    .foodiv {
+        width: 12%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .foodiv {
+        width: 16%;
+    }
+}
+
+@media screen and (max-width: 750px) {
+    .banklist ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+        .banklist ul li img {
+            width: 78%;
+        }
+
+    .ui-button {
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .foodiv {
+        width: 34%;
+    }
+}

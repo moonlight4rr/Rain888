@@ -1,0 +1,26 @@
+
+/*全局样式*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+legend{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#addr-show, #addr-show02,#addr-show03{
+    width: 200px;
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+
+
+select {
+    width: 120px;
+    height: 30px;
+}

@@ -1,0 +1,107 @@
+﻿body {
+    font-size:15px;
+}
+.banner, .page, .mainpage {
+    width:100%;
+}
+.banner {
+    position: relative;
+}
+    .banner .fixed-image {
+        background-size: cover;
+        background-attachment: fixed !important;
+        background-position: center center;
+        background-repeat: no-repeat;
+        height: 466px;
+        width: 100%;
+       
+    }
+.banner_headline {
+    position: absolute;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 153px;
+}
+.banner .dark-translucent-bg {
+    background-position: 50% 0;
+    background-repeat: no-repeat;
+    z-index: 1;
+    position: relative;
+}
+
+.dark-translucent-bg .banner_headline {
+    color: white;
+}
+.banner .dark-translucent-bg.container {
+    z-index: 3;
+    position: relative;
+    width: 1200px;
+    margin: 0 auto;
+}
+.dark-translucent-bg .banner_headline .banner_titile {
+    margin-top: 20px;
+}
+.dark-translucent-bg .banner_headline .banner_head
+{
+    display: block;
+    width: 30px;
+    height: 5px;
+    margin: 15px 0 15px;
+    background-color: #cccccc;
+    position: relative;
+}
+.mainpage .center .banner_head {
+    display: block;
+    width: 30px;
+    height: 5px;
+    margin: 15px 0 15px;
+    background-color: black;
+    position: relative;
+}
+.page {
+    width: 100%;
+    background-color: rgba(250, 250, 250, 0.9);
+    z-index: 2;
+}
+.intro {
+    width:80%;
+    margin:0 auto;
+    height: 65px;
+    line-height: 65px;
+}
+.breadcrumb {
+    background-color: transparent;
+    margin-bottom: 0;
+    font-size: 13px;
+    padding: 8px 0;
+    height: 55px;
+    line-height: 55px;
+}
+    .page .intro .page_intro {
+        width: 1200px;
+        margin: 0 auto;
+    }
+
+/*center*/
+.mainpage{
+    width:100%;
+    padding-bottom:120px;
+}
+.center{
+    width:1200px;
+    margin:0 auto;
+    list-style:none;
+}
+
+.list-icons li, .list li {
+    padding: 5px 0;
+}
+
+
+/*media*/
+@media only screen and (max-width: 1200px){
+    .intro, .center, .container {
+        width: 80%;
+        margin: 0 auto;
+    }
+}

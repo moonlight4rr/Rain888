@@ -1,0 +1,802 @@
+﻿*{padding:0; margin:0;}
+.content_box{margin:30px;}
+.home_content{width:98%;margin:0 auto;margin-top:30px;}
+.homebox,h3 {font-family: cursive!important;color:#fff;}
+.homebox{border-radius: 1em;margin:8px;box-shadow:0 2px 5px 0 rgba(0,0,0,0.16), 0 2px 10px 0 rgba(0,0,0,0.12);}
+.text {padding-top: 15px; padding-left: 15px;}
+.text-msg {font-size: 24px;text-align: center;margin-bottom:5px;padding-bottom:20px;}
+.text_logo{text-align:center;margin:8px;margin-top:-13px;list-style:none;}
+.img_a {text-indent:17px;font-size:17px;}
+
+@media(max-width:1366px){
+    .img_left {margin-left:26px;}
+}
+@media(max-width:768px) {
+    .img_left {margin-left:32px;}
+}
+.col-lg-1, .col-lg-10, .col-lg-11, .col-lg-12, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-md-1, .col-md-10, .col-md-11, .col-md-12, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-sm-1, .col-sm-10, .col-sm-11, .col-sm-12, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-xs-1, .col-xs-10, .col-xs-11, .col-xs-12, .col-xs-2, .col-xs-3, .col-xs-4, .col-xs-5, .col-xs-6, .col-xs-7, .col-xs-8, .col-xs-9 {
+    padding: 0 15px;
+}
+
+.no-boder {
+    border: 1px solid #f3f3f3
+}
+
+h4 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.panel {
+    border-radius: 0;
+    display: inline-block;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.panel-left {
+    width: 90px;
+    height: 90px;
+    border: 2px solid #fff;
+    border-radius: 100%;
+    overflow: hidden;
+    margin: 14px
+}
+
+    .panel-left .fa-5x {
+        font-size: 4em;
+        color: rgba(255,255,255,.35);
+        padding: 22px 0;
+        margin-bottom: 30px
+    }
+
+.panel-right {
+    width: 65%;
+    height: 124px;
+    background: 0 0;
+    margin-bottom: 0;
+    color: #2b2e33;
+    background-color: #fff
+}
+
+    .panel-right h3 {
+        font-size: 50px;
+        padding: 25px 10px 13px;
+        color: #8a8a8a
+    }
+
+.panel-back {
+    background-color: #fff
+}
+
+.panel-default {
+    border-color: #ececec
+}
+
+    .panel-default > .panel-heading {
+        color: #000;
+        border-color: #fff;
+        font-weight: 700;
+        background: #fff;
+        font-size: 16px
+    }
+
+.panel-heading {
+    padding: 15px 15px 0;
+    border-bottom: 1px solid transparent;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px
+}
+
+.green {
+    background-color: #1cc09f;
+    color: #fff
+}
+
+.blue {
+    background-color: #63a3df;
+    color: #fff
+}
+
+.red {
+    background-color: #fb5651;
+    color: #fff;
+}
+
+.brown {
+    background-color: #e6a548;
+    color: #fff;
+}
+
+/* -------------------------------------
+ * Bar container
+ * ------------------------------------- */
+.radial-bar {
+    position: relative;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 50%;
+    border: 2px solid #fafafa;
+    background-color: transparent;
+    margin-bottom: 20px;
+    -webkit-box-sizing: content-box;
+    -moz-box-sizing: content-box;
+    box-sizing: content-box;
+    width: 80px;
+    height: 80px;
+    font-size: 18px;
+}
+
+    .radial-bar:after, .radial-bar > img {
+        display: inline-block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        border-radius: 50%;
+        text-align: center;
+        font-weight: bold;
+        color: #a1a2a3;
+    }
+
+    .radial-bar:after {
+        content: attr(data-label);
+        background-color: #fff;
+        z-index: 101;
+    }
+
+    .radial-bar > img {
+        z-index: 102;
+    }
+
+    .radial-bar:after, .radial-bar > img {
+        width: 70px;
+        height: 70px;
+        margin-left: 5px;
+        margin-top: 5px;
+        line-height: 56px;
+    }
+
+    .radial-bar.radial-bar-0 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(90deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-5 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(108deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-10 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(126deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-15 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(144deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-20 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(162deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-25 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(180deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-30 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(198deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-35 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(216deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-40 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(234deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-45 {
+        background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(252deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-50 {
+        background-image: linear-gradient(270deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-55 {
+        background-image: linear-gradient(288deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-60 {
+        background-image: linear-gradient(306deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-65 {
+        background-image: linear-gradient(324deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-70 {
+        background-image: linear-gradient(342deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-75 {
+        background-image: linear-gradient(360deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-80 {
+        background-image: linear-gradient(378deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-85 {
+        background-image: linear-gradient(396deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-90 {
+        background-image: linear-gradient(414deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-95 {
+        background-image: linear-gradient(432deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+    .radial-bar.radial-bar-100 {
+        background-image: linear-gradient(450deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+    }
+
+.radial-bar-primary.radial-bar-0 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(90deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-5 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(108deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-10 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(126deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-15 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(144deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-20 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(162deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-25 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(180deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-30 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(198deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-35 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(216deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-40 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(234deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-45 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(252deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-50 {
+    background-image: linear-gradient(270deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-55 {
+    background-image: linear-gradient(288deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-60 {
+    background-image: linear-gradient(306deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-65 {
+    background-image: linear-gradient(324deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-70 {
+    background-image: linear-gradient(342deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-75 {
+    background-image: linear-gradient(360deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-80 {
+    background-image: linear-gradient(378deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-85 {
+    background-image: linear-gradient(396deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-90 {
+    background-image: linear-gradient(414deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-95 {
+    background-image: linear-gradient(432deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-primary.radial-bar-100 {
+    background-image: linear-gradient(450deg, #317eeb 50%, transparent 50%, transparent), linear-gradient(270deg, #317eeb 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-0 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(90deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-5 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(108deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-10 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(126deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-15 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(144deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-20 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(162deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-25 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(180deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-30 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(198deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-35 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(216deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-40 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(234deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-45 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(252deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-50 {
+    background-image: linear-gradient(270deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-55 {
+    background-image: linear-gradient(288deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-60 {
+    background-image: linear-gradient(306deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-65 {
+    background-image: linear-gradient(324deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-70 {
+    background-image: linear-gradient(342deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-75 {
+    background-image: linear-gradient(360deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-80 {
+    background-image: linear-gradient(378deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-85 {
+    background-image: linear-gradient(396deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-90 {
+    background-image: linear-gradient(414deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-95 {
+    background-image: linear-gradient(432deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-success.radial-bar-100 {
+    background-image: linear-gradient(450deg, #33b86c 50%, transparent 50%, transparent), linear-gradient(270deg, #33b86c 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-0 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(90deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-5 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(108deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-10 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(126deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-15 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(144deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-20 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(162deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-25 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(180deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-30 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(198deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-35 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(216deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-40 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(234deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-45 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(252deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-50 {
+    background-image: linear-gradient(270deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-55 {
+    background-image: linear-gradient(288deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-60 {
+    background-image: linear-gradient(306deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-65 {
+    background-image: linear-gradient(324deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-70 {
+    background-image: linear-gradient(342deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-75 {
+    background-image: linear-gradient(360deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-80 {
+    background-image: linear-gradient(378deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-85 {
+    background-image: linear-gradient(396deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-90 {
+    background-image: linear-gradient(414deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-95 {
+    background-image: linear-gradient(432deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-info.radial-bar-100 {
+    background-image: linear-gradient(450deg, #29b6f6 50%, transparent 50%, transparent), linear-gradient(270deg, #29b6f6 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-0 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(90deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-5 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(108deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-10 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(126deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-15 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(144deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-20 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(162deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-25 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(180deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-30 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(198deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-35 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(216deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-40 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(234deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-45 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(252deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-50 {
+    background-image: linear-gradient(270deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-55 {
+    background-image: linear-gradient(288deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-60 {
+    background-image: linear-gradient(306deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-65 {
+    background-image: linear-gradient(324deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-70 {
+    background-image: linear-gradient(342deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-75 {
+    background-image: linear-gradient(360deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-80 {
+    background-image: linear-gradient(378deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-85 {
+    background-image: linear-gradient(396deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-90 {
+    background-image: linear-gradient(414deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-95 {
+    background-image: linear-gradient(432deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-warning.radial-bar-100 {
+    background-image: linear-gradient(450deg, #ffd740 50%, transparent 50%, transparent), linear-gradient(270deg, #ffd740 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-0 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(90deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-5 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(108deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-10 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(126deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-15 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(144deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-20 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(162deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-25 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(180deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-30 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(198deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-35 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(216deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-40 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(234deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-45 {
+    background-image: linear-gradient(90deg, #fafafa 50%, transparent 50%, transparent), linear-gradient(252deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-50 {
+    background-image: linear-gradient(270deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-55 {
+    background-image: linear-gradient(288deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-60 {
+    background-image: linear-gradient(306deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-65 {
+    background-image: linear-gradient(324deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-70 {
+    background-image: linear-gradient(342deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-75 {
+    background-image: linear-gradient(360deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-80 {
+    background-image: linear-gradient(378deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-85 {
+    background-image: linear-gradient(396deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-90 {
+    background-image: linear-gradient(414deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-95 {
+    background-image: linear-gradient(432deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-danger.radial-bar-100 {
+    background-image: linear-gradient(450deg, #ef5350 50%, transparent 50%, transparent), linear-gradient(270deg, #ef5350 50%, #fafafa 50%, #fafafa);
+}
+
+.radial-bar-lg {
+    width: 100px;
+    height: 100px;
+    font-size: 20px;
+}
+
+    .radial-bar-lg:after, .radial-bar-lg > img {
+        width: 88px;
+        height: 88px;
+        margin-left: 6px;
+        margin-top: 6px;
+        line-height: 70px;
+    }
+
+.radial-bar-sm {
+    width: 50px;
+    height: 50px;
+    font-size: 12px;
+}
+
+    .radial-bar-sm:after, .radial-bar-sm > img {
+        width: 35px;
+        height: 35px;
+        margin-left: 7.5px;
+        margin-top: 7.5px;
+        line-height: 35px;
+    }
+
+.radial-bar-xs {
+    width: 30px;
+    height: 30px;
+    font-size: 8px;
+}
+
+    .radial-bar-xs:after, .radial-bar-xs > img {
+        width: 21px;
+        height: 21px;
+        margin-left: 4.5px;
+        margin-top: 4.5px;
+        line-height: 21px;
+    }
+
+.radial-bar {
+    background-clip: content-box;
+}
+
+/*3*/
+.box-header {
+    width: 100%;
+    font-size: 21px;
+    font-weight: 200;
+    line-height: 30px;
+    padding: 10px 15px;
+}
+
+    .box-header .title {
+        display: inline;
+    }
+
+.box-content {
+    margin-bottom: 7px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: #fff;
+    display: block;
+    -webkit-box-shadow: 0 1px 3px rgba(0,0,0,.055);
+    -moz-box-shadow: 0 1px 3px rgba(0,0,0,.055);
+    box-shadow: 0 1px 3px rgba(0,0,0,.055);
+    position: relative;
+}
+
+    .box-content .fa {
+        font-size: 30px;
+        top: 0;
+        vertical-align: middle;
+        position: absolute;
+        right: 10px;
+        line-height: 68px;
+    }
+
+.box-statistic:hover [class*=fa-].align-right {
+    right: 15px;
+    -webkit-transition: right .1s linear;
+    -moz-transition: right .1s linear;
+    -o-transition: right .1s linear;
+    transition: right .1s linear
+}
+@media only screen and (max-width:1366px) {
+    .panel-right {
+    width:100%;
+    }
+
+    .panel-left {
+        width: 90px;
+        height: 90px;
+        border: 2px solid #fff;
+        border-radius: 100%;
+        overflow: hidden;
+        margin: 14px auto;
+        padding-left: 0px;
+        margin-left: 60px;
+    }
+    .box-header .title {
+        display: block;
+    }
+}
+@media only screen and (max-width:768px) {
+    .panel-left {
+        width: 85px;
+        height: 85px;
+        border: 2px solid #fff;
+        border-radius: 100%;
+        overflow: hidden;
+        margin: 14px;
+    }
+}
+
+h3, h4, h5 {
+    margin-top: 5px;
+    font-weight: 600;
+}
+.fa {
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+}
+.page-content {
+margin-top:20px;
+}
+
+.btn,.btn:hover {
+box-shadow:none;
+}

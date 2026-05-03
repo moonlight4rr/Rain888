@@ -1,0 +1,80 @@
+﻿p {
+margin:0;
+}
+.list {
+    padding:3% 0;
+    padding-left: 2%;
+    
+}
+.wdTit {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2%;
+}
+    .wdTit p {
+    margin-right:16px;
+    width:70px;
+
+    }
+.wdAdd {
+    text-align:center;
+    cursor:pointer;
+}
+.wdAddBox {
+width:100%;
+
+}
+.wdBox {
+display:flex;
+flex-direction:row;
+padding-left:80px;
+}
+.wdTit1 {
+display:flex;
+align-items:center;
+margin-top:20px;
+margin-right:45px;
+}
+    .wdTit1 p {
+        width: 34px;
+        margin-right: 12px;
+    }
+.wdBox button {
+    width: 70px;
+    height: 34px;
+    margin-top: 20px;
+}
+.success {
+    margin-left: 86px;
+    width:120px;
+}
+
+@media screen and (max-width: 414px) {
+    .wdTit p {
+
+        width: 20%;
+    }
+    .list {
+  
+        padding-left: 8%;
+    }
+    .wdTit {
+ 
+        margin-bottom: 6%;
+    }
+    .wdBox {
+        display: flex;
+        flex-direction: column;
+        padding-left: 38px;
+        border: 1px solid #eee;
+        padding-bottom: 6%;
+        margin-bottom: 7%;
+        margin-right: 9%;
+    }
+    .wdAddBox {
+        margin-top: 7%;
+    }
+    .shang {
+    width:30%;
+    }
+}

@@ -1,0 +1,64 @@
+﻿button{
+
+}
+.rowpad{
+    padding:8px 0!important;
+}
+.key{
+    border: none!important;
+    background: #fff!important ;
+    border-bottom: 1px dotted!important ;
+    padding-bottom: 12px!important ;
+}
+.triangle {
+    color: initial;
+    position: absolute;
+    right: 19px;
+    top: 36px;
+    font-size: 10px;
+}
+.select2 >ul{
+    background-color: #fff;
+    margin: 0;
+    display: none;
+    min-width: 100px;
+    max-height: 650px;
+    overflow-y: auto;
+    opacity: 0;
+    position: absolute;
+    z-index: 999;
+    will-change: width, height;
+}
+.select2 > ul li{
+    clear: both;
+    color: rgba(0,0,0,0.87);
+    cursor: pointer;
+    min-height: 35px;
+    line-height: 1.5rem;
+    width: 100%;
+    text-align: left;
+    text-transform: none;
+}
+.select {
+    width: 100%;
+    position: relative;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    height: 24px;
+    line-height: 24px;
+    font-size: 1rem;
+    margin: 0 0 29px 0;
+    padding: 0;
+    display: block;
+}
+.select2 {
+    border: none;
+    box-shadow: none;
+}
+
+option{
+    height:42px!important ;
+
+}
